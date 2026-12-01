@@ -1,0 +1,843 @@
+{
+  "recordings_per_source_per_split": 12,
+  "window_rows": 40,
+  "frame_cap": 400,
+  "panels": {
+    "development": {
+      "kai": {
+        "counts": {
+          "candidate": 104,
+          "continuous": 104,
+          "valid_wrist": 11,
+          "moving_wrist": 11,
+          "binary_gripper": 0,
+          "single_crossing": 0
+        },
+        "wrist_recordings": 2,
+        "event_recordings": 0,
+        "typical_target_hz": 30.000000300000135,
+        "example": {
+          "wrist": {
+            "record_ordinal": 1,
+            "first_frame": 0,
+            "duration_s": 1.3,
+            "wrist_rmse_mm": 8.259728550712552,
+            "wrist_speed_p95_m_s": 0.6494847736477647,
+            "fitted_wrist_speed_p95_m_s": 0.5544640692505212
+          }
+        },
+        "arms": {
+          "spline-k4-stride1": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 12.655824409091089,
+            "speed_p95_error_m_s": 0.1802108473112077,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride1": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 12.038978616862869,
+            "speed_p95_error_m_s": 0.2374948225287546,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride1": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 4.958132796773637,
+            "speed_p95_error_m_s": 0.07943767747587822,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride1": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 4.969807741029562,
+            "speed_p95_error_m_s": 0.0941691341363672,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride2": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 12.678052969962222,
+            "speed_p95_error_m_s": 0.18208471846514887,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride2": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 12.056461801438736,
+            "speed_p95_error_m_s": 0.23746842348858047,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride2": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 5.043953528415115,
+            "speed_p95_error_m_s": 0.08146530740761376,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride2": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 5.055901092224576,
+            "speed_p95_error_m_s": 0.0888729401712182,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride4": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 12.845129637832247,
+            "speed_p95_error_m_s": 0.18075457940444417,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride4": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 12.167440174883266,
+            "speed_p95_error_m_s": 0.2310065660688996,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride4": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 5.398994734696701,
+            "speed_p95_error_m_s": 0.0923560363617724,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride4": {
+            "wrist_count": 11,
+            "wrist_rmse_mm": 5.532785241679486,
+            "speed_p95_error_m_s": 0.076345286660423,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          }
+        }
+      },
+      "hifi_umi": {
+        "counts": {
+          "candidate": 108,
+          "continuous": 108,
+          "valid_wrist": 108,
+          "moving_wrist": 0,
+          "binary_gripper": 108,
+          "single_crossing": 21
+        },
+        "wrist_recordings": 0,
+        "event_recordings": 7,
+        "typical_target_hz": 24.99999999999998,
+        "example": {
+          "event": {
+            "record_ordinal": 1,
+            "first_frame": 0,
+            "duration_s": 1.56,
+            "recorded_event_s": 0.88,
+            "fitted_event_s": 0.88,
+            "wrist_rmse_mm": null,
+            "wrist_speed_p95_m_s": null,
+            "fitted_wrist_speed_p95_m_s": null,
+            "extra_crossings": 0
+          }
+        },
+        "arms": {
+          "spline-k4-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 2,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 4.21052631578943
+          },
+          "cosine-k4-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 2,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 14.736842105263314
+          },
+          "spline-k8-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 0.0
+          },
+          "cosine-k8-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 2,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 0.0
+          },
+          "spline-k4-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 2,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 25.263157894736956
+          },
+          "cosine-k4-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 2,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 29.473684210526482
+          },
+          "spline-k8-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 20.952380952381013
+          },
+          "cosine-k8-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 2,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 21.052631578947434
+          },
+          "spline-k4-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 40.00000000000002
+          },
+          "cosine-k4-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 3,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 44.44444444444462
+          },
+          "spline-k8-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 41.90476190476194
+          },
+          "cosine-k8-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 21,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 39.99999999999998
+          }
+        },
+        "event_brackets": {
+          "1": {
+            "minimax_ms": 0.0,
+            "midpoint_error_ms": 0.0
+          },
+          "2": {
+            "minimax_ms": 19.047619047619058,
+            "midpoint_error_ms": 19.047619047619055
+          },
+          "4": {
+            "minimax_ms": 59.04761904761904,
+            "midpoint_error_ms": 41.90476190476196
+          }
+        }
+      },
+      "franka_panda": {
+        "counts": {
+          "candidate": 72,
+          "continuous": 72,
+          "valid_wrist": 72,
+          "moving_wrist": 72,
+          "binary_gripper": 72,
+          "single_crossing": 0
+        },
+        "wrist_recordings": 12,
+        "event_recordings": 0,
+        "typical_target_hz": 30.000000300000035,
+        "example": {
+          "wrist": {
+            "record_ordinal": 1,
+            "first_frame": 0,
+            "duration_s": 1.2999999999999998,
+            "wrist_rmse_mm": 0.11458110648002422,
+            "wrist_speed_p95_m_s": 0.21443107375015655,
+            "fitted_wrist_speed_p95_m_s": 0.2147027616849994
+          }
+        },
+        "arms": {
+          "spline-k4-stride1": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 1.039315105825053,
+            "speed_p95_error_m_s": 0.010309407407717167,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride1": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 2.20780027737173,
+            "speed_p95_error_m_s": 0.01493148209290102,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride1": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 0.30813969571181027,
+            "speed_p95_error_m_s": 0.0036923091900836293,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride1": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 0.8152464904425836,
+            "speed_p95_error_m_s": 0.010862507864224484,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride2": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 1.0423392703128924,
+            "speed_p95_error_m_s": 0.01014173824278871,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride2": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 2.2105205665470686,
+            "speed_p95_error_m_s": 0.015200092724017511,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride2": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 0.3169110186410166,
+            "speed_p95_error_m_s": 0.003710293837619027,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride2": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 0.8263181775808228,
+            "speed_p95_error_m_s": 0.011535403016151392,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride4": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 1.0675561115133876,
+            "speed_p95_error_m_s": 0.009435705527529044,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride4": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 2.2411973283515696,
+            "speed_p95_error_m_s": 0.01604405231394476,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride4": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 0.35404275970175436,
+            "speed_p95_error_m_s": 0.0035364730223839077,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride4": {
+            "wrist_count": 72,
+            "wrist_rmse_mm": 0.9653961722741108,
+            "speed_p95_error_m_s": 0.016112876582159166,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          }
+        }
+      }
+    },
+    "held_out": {
+      "kai": {
+        "counts": {
+          "candidate": 75,
+          "continuous": 75,
+          "valid_wrist": 2,
+          "moving_wrist": 2,
+          "binary_gripper": 0,
+          "single_crossing": 0
+        },
+        "wrist_recordings": 1,
+        "event_recordings": 0,
+        "typical_target_hz": 30.000000300000135,
+        "example": {
+          "wrist": {
+            "record_ordinal": 15,
+            "first_frame": 0,
+            "duration_s": 1.2999999999999998,
+            "wrist_rmse_mm": 17.01813325760093,
+            "wrist_speed_p95_m_s": 1.6346239147913633,
+            "fitted_wrist_speed_p95_m_s": 1.2040480559948799
+          }
+        },
+        "arms": {
+          "spline-k4-stride1": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 33.0325578089289,
+            "speed_p95_error_m_s": 0.5190334652650479,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride1": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 22.93633225662262,
+            "speed_p95_error_m_s": 0.46050982930888007,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride1": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 15.55397863511309,
+            "speed_p95_error_m_s": 0.21680702463914603,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride1": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 13.46569974384218,
+            "speed_p95_error_m_s": 0.2015070483956672,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride2": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 33.10865682950498,
+            "speed_p95_error_m_s": 0.5301625845844762,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride2": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 23.039905136587993,
+            "speed_p95_error_m_s": 0.46608180283515654,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride2": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 15.899905998696566,
+            "speed_p95_error_m_s": 0.2016025509947551,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride2": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 13.976107527042256,
+            "speed_p95_error_m_s": 0.17359036489358065,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride4": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 33.75684355822902,
+            "speed_p95_error_m_s": 0.542857284934335,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride4": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 23.779462385816686,
+            "speed_p95_error_m_s": 0.4715144626246717,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride4": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 17.92526030101142,
+            "speed_p95_error_m_s": 0.2302718329455793,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride4": {
+            "wrist_count": 2,
+            "wrist_rmse_mm": 16.654771474732478,
+            "speed_p95_error_m_s": 0.27180856469009845,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          }
+        }
+      },
+      "hifi_umi": {
+        "counts": {
+          "candidate": 100,
+          "continuous": 100,
+          "valid_wrist": 100,
+          "moving_wrist": 0,
+          "binary_gripper": 100,
+          "single_crossing": 12
+        },
+        "wrist_recordings": 0,
+        "event_recordings": 6,
+        "typical_target_hz": 24.99999999999998,
+        "example": {
+          "event": {
+            "record_ordinal": 15,
+            "first_frame": 0,
+            "duration_s": 1.56,
+            "recorded_event_s": 0.64,
+            "fitted_event_s": 0.64,
+            "wrist_rmse_mm": null,
+            "wrist_speed_p95_m_s": null,
+            "fitted_wrist_speed_p95_m_s": null,
+            "extra_crossings": 0
+          }
+        },
+        "arms": {
+          "spline-k4-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 3.333333333333336
+          },
+          "cosine-k4-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 26.66666666666651
+          },
+          "spline-k8-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 0.0
+          },
+          "cosine-k8-stride1": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 0.0
+          },
+          "spline-k4-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 26.666666666666746
+          },
+          "cosine-k4-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 29.999999999999996
+          },
+          "spline-k8-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 13.333333333333401
+          },
+          "cosine-k8-stride2": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 30.000000000000103
+          },
+          "spline-k4-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 50.00000000000005
+          },
+          "cosine-k4-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 43.33333333333343
+          },
+          "spline-k8-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 26.66666666666669
+          },
+          "cosine-k8-stride4": {
+            "wrist_count": 0,
+            "wrist_rmse_mm": null,
+            "speed_p95_error_m_s": null,
+            "event_count": 12,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": 50.00000000000005
+          }
+        },
+        "event_brackets": {
+          "1": {
+            "minimax_ms": 0.0,
+            "midpoint_error_ms": 0.0
+          },
+          "2": {
+            "minimax_ms": 20.00000000000004,
+            "midpoint_error_ms": 20.000000000000057
+          },
+          "4": {
+            "minimax_ms": 60.00000000000006,
+            "midpoint_error_ms": 43.33333333333331
+          }
+        }
+      },
+      "franka_panda": {
+        "counts": {
+          "candidate": 75,
+          "continuous": 75,
+          "valid_wrist": 74,
+          "moving_wrist": 74,
+          "binary_gripper": 73,
+          "single_crossing": 0
+        },
+        "wrist_recordings": 12,
+        "event_recordings": 0,
+        "typical_target_hz": 30.000000300000135,
+        "example": {
+          "wrist": {
+            "record_ordinal": 13,
+            "first_frame": 0,
+            "duration_s": 1.2999999999999998,
+            "wrist_rmse_mm": 0.07688076575363335,
+            "wrist_speed_p95_m_s": 0.10948909542502455,
+            "fitted_wrist_speed_p95_m_s": 0.10917207920948642
+          }
+        },
+        "arms": {
+          "spline-k4-stride1": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.9887374239492127,
+            "speed_p95_error_m_s": 0.01262728432891093,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride1": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 2.2449780258174696,
+            "speed_p95_error_m_s": 0.014267171888285371,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride1": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.27984374332546996,
+            "speed_p95_error_m_s": 0.0035304600477321195,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride1": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.8058352146030598,
+            "speed_p95_error_m_s": 0.01106280565429332,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride2": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.9909260690774642,
+            "speed_p95_error_m_s": 0.012389399032107055,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride2": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 2.2468603750171994,
+            "speed_p95_error_m_s": 0.014431037533310558,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride2": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.28555119948463786,
+            "speed_p95_error_m_s": 0.0034782157319897585,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride2": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.8152830671553877,
+            "speed_p95_error_m_s": 0.012036757951259892,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k4-stride4": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 1.0124975570146342,
+            "speed_p95_error_m_s": 0.011714869958163152,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k4-stride4": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 2.2738230144488933,
+            "speed_p95_error_m_s": 0.015083008938475107,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "spline-k8-stride4": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.3141931854700623,
+            "speed_p95_error_m_s": 0.0036764460313119538,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          },
+          "cosine-k8-stride4": {
+            "wrist_count": 74,
+            "wrist_rmse_mm": 0.9469257919022043,
+            "speed_p95_error_m_s": 0.017835520092488212,
+            "event_count": 0,
+            "event_misses": 0,
+            "extra_crossings": 0,
+            "event_absolute_lag_ms": null
+          }
+        }
+      }
+    }
+  }
+}

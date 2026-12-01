@@ -1,0 +1,26 @@
+[
+  {
+    "members": 4,
+    "trials": 40000,
+    "variance": 1.2490577224347663,
+    "pair_covariance": 0.2538325946655083,
+    "expected_variance": 1.25,
+    "expected_pair_covariance": 0.25
+  },
+  {
+    "members": 16,
+    "trials": 40000,
+    "variance": 1.063926538009672,
+    "pair_covariance": 0.06326928534915041,
+    "expected_variance": 1.0625,
+    "expected_pair_covariance": 0.0625
+  },
+  {
+    "members": 64,
+    "trials": 40000,
+    "variance": 1.0153302504456068,
+    "pair_covariance": 0.015418092497340519,
+    "expected_variance": 1.015625,
+    "expected_pair_covariance": 0.015625
+  }
+]

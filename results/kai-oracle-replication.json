@@ -1,0 +1,1403 @@
+{
+  "recording_ordinals": [
+    25,
+    72
+  ],
+  "frame_cap": 400,
+  "window_rows": 40,
+  "source": "kai-v3",
+  "records": [
+    {
+      "record": 25,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 26,
+      "counts": {
+        "candidate": 6,
+        "continuous": 6,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 27,
+      "counts": {
+        "candidate": 6,
+        "continuous": 6,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 28,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 29,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 30,
+      "counts": {
+        "candidate": 9,
+        "continuous": 9,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 31,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 8,
+        "moving_wrist": 8,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 18.723816401828124,
+          "speed_p95_error_m_s": 0.20396585744497314
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 18.236034826478672,
+          "speed_p95_error_m_s": 0.26868872851018455
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 7.2936445996968775,
+          "speed_p95_error_m_s": 0.07415534684730966
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 6.2298657828615,
+          "speed_p95_error_m_s": 0.08613272026928054
+        }
+      }
+    },
+    {
+      "record": 32,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 2,
+        "moving_wrist": 2,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 28.18942057248101,
+          "speed_p95_error_m_s": 0.22286395764034417
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 31.617813464132666,
+          "speed_p95_error_m_s": 0.4670492048804316
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 10.671803886275146,
+          "speed_p95_error_m_s": 0.04178353387532241
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 8.42795588019467,
+          "speed_p95_error_m_s": 0.12012000154879937
+        }
+      }
+    },
+    {
+      "record": 33,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 34,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 3,
+        "moving_wrist": 3,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 13.30467745435324,
+          "speed_p95_error_m_s": 0.07922178161817463
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 16.95602775617437,
+          "speed_p95_error_m_s": 0.1620961213692277
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 5.725409254848839,
+          "speed_p95_error_m_s": 0.06033622205754713
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 4.543443107278721,
+          "speed_p95_error_m_s": 0.04158885690402344
+        }
+      }
+    },
+    {
+      "record": 35,
+      "counts": {
+        "candidate": 7,
+        "continuous": 7,
+        "valid_wrist": 6,
+        "moving_wrist": 6,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 16.51641608370421,
+          "speed_p95_error_m_s": 0.1353096779468538
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 15.380474867418208,
+          "speed_p95_error_m_s": 0.18825604582253672
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 6.3760660163696015,
+          "speed_p95_error_m_s": 0.10098583499884628
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 5.945402993644205,
+          "speed_p95_error_m_s": 0.10478320531787981
+        }
+      }
+    },
+    {
+      "record": 36,
+      "counts": {
+        "candidate": 6,
+        "continuous": 6,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 37,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 7,
+        "moving_wrist": 7,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 5.044715282018302,
+          "speed_p95_error_m_s": 0.05516644922000629
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 3.965811219704119,
+          "speed_p95_error_m_s": 0.06565562712145882
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 1.9087917645389005,
+          "speed_p95_error_m_s": 0.028247004564443005
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 1.5024474277382573,
+          "speed_p95_error_m_s": 0.02566145689036361
+        }
+      }
+    },
+    {
+      "record": 38,
+      "counts": {
+        "candidate": 6,
+        "continuous": 6,
+        "valid_wrist": 1,
+        "moving_wrist": 1,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 18.51200462929392,
+          "speed_p95_error_m_s": 0.11625922694652224
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 17.43447297132537,
+          "speed_p95_error_m_s": 0.11014161680299928
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 4.188986598835173,
+          "speed_p95_error_m_s": 0.04975154265156184
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 4.161326025582755,
+          "speed_p95_error_m_s": 0.03367440460545973
+        }
+      }
+    },
+    {
+      "record": 39,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 10,
+        "moving_wrist": 10,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 13.599961807708855,
+          "speed_p95_error_m_s": 0.16456985733849025
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 13.118448280765998,
+          "speed_p95_error_m_s": 0.24482577268982694
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 6.455743766278863,
+          "speed_p95_error_m_s": 0.1244074592873484
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 5.383384939525542,
+          "speed_p95_error_m_s": 0.13497306342885168
+        }
+      }
+    },
+    {
+      "record": 40,
+      "counts": {
+        "candidate": 7,
+        "continuous": 7,
+        "valid_wrist": 1,
+        "moving_wrist": 1,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 15.437683149312344,
+          "speed_p95_error_m_s": 0.02564838232017108
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 14.003385705808734,
+          "speed_p95_error_m_s": 0.23125067250190712
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 8.19997752919598,
+          "speed_p95_error_m_s": 0.15534029887451628
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 6.139796337331118,
+          "speed_p95_error_m_s": 0.11520435672986207
+        }
+      }
+    },
+    {
+      "record": 41,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 42,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 3,
+        "moving_wrist": 3,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 29.345935104109504,
+          "speed_p95_error_m_s": 0.3477346920641346
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 24.30027558462784,
+          "speed_p95_error_m_s": 0.4299904112072191
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 11.330626891928246,
+          "speed_p95_error_m_s": 0.25785578733846987
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 7.659672753151725,
+          "speed_p95_error_m_s": 0.2511633878072228
+        }
+      }
+    },
+    {
+      "record": 43,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 44,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 45,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 46,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 47,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 48,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 49,
+      "counts": {
+        "candidate": 7,
+        "continuous": 7,
+        "valid_wrist": 7,
+        "moving_wrist": 7,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 15.212280794760527,
+          "speed_p95_error_m_s": 0.10527454965402007
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 11.199613355295103,
+          "speed_p95_error_m_s": 0.14491547347174458
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 5.244975732462715,
+          "speed_p95_error_m_s": 0.06633402791065918
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 4.135221554097905,
+          "speed_p95_error_m_s": 0.044304499395444306
+        }
+      }
+    },
+    {
+      "record": 50,
+      "counts": {
+        "candidate": 6,
+        "continuous": 6,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 51,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 52,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 2,
+        "moving_wrist": 2,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 17.514271122895032,
+          "speed_p95_error_m_s": 0.22074116309853942
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 18.67471737807637,
+          "speed_p95_error_m_s": 0.34679779481909967
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 11.287137594289637,
+          "speed_p95_error_m_s": 0.1478844286617715
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 8.357405282200487,
+          "speed_p95_error_m_s": 0.18501768883972403
+        }
+      }
+    },
+    {
+      "record": 53,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 54,
+      "counts": {
+        "candidate": 7,
+        "continuous": 7,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 55,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 9,
+        "moving_wrist": 9,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 27.471783762328627,
+          "speed_p95_error_m_s": 0.2028811869525201
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 26.125667763568707,
+          "speed_p95_error_m_s": 0.402318977137928
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 10.144918262875999,
+          "speed_p95_error_m_s": 0.13080962323925538
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 8.24784929685244,
+          "speed_p95_error_m_s": 0.13741844131485412
+        }
+      }
+    },
+    {
+      "record": 56,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 8,
+        "moving_wrist": 8,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 10.29820361100959,
+          "speed_p95_error_m_s": 0.10059253189398634
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 10.1754403558336,
+          "speed_p95_error_m_s": 0.12916603311584476
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 4.478816838621324,
+          "speed_p95_error_m_s": 0.06647481334495482
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 3.824555373220346,
+          "speed_p95_error_m_s": 0.051274028447446995
+        }
+      }
+    },
+    {
+      "record": 57,
+      "counts": {
+        "candidate": 3,
+        "continuous": 3,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 58,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 7,
+        "moving_wrist": 7,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 14.539578259936048,
+          "speed_p95_error_m_s": 0.09682029007041516
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 15.440751755080791,
+          "speed_p95_error_m_s": 0.24665380627178493
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 6.363112236203831,
+          "speed_p95_error_m_s": 0.07395348161001292
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 5.9681121704168385,
+          "speed_p95_error_m_s": 0.10756720555453388
+        }
+      }
+    },
+    {
+      "record": 59,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 9,
+        "moving_wrist": 9,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 11.861467693672678,
+          "speed_p95_error_m_s": 0.16325442262519851
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 10.776940184548772,
+          "speed_p95_error_m_s": 0.2142814673370577
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 4.894619889223204,
+          "speed_p95_error_m_s": 0.10757718226747501
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 4.27574614485146,
+          "speed_p95_error_m_s": 0.13138474983848175
+        }
+      }
+    },
+    {
+      "record": 60,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 10,
+        "moving_wrist": 10,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 7.931302551397961,
+          "speed_p95_error_m_s": 0.08835467349866204
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 8.433260899139565,
+          "speed_p95_error_m_s": 0.15171520247635203
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 2.891602095029178,
+          "speed_p95_error_m_s": 0.05286106088681871
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 3.255159663857925,
+          "speed_p95_error_m_s": 0.06284878403544988
+        }
+      }
+    },
+    {
+      "record": 61,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 10,
+        "moving_wrist": 10,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 11.714608282277045,
+          "speed_p95_error_m_s": 0.17961706039591102
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 9.874158623484764,
+          "speed_p95_error_m_s": 0.23404330538173107
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 5.572970923978042,
+          "speed_p95_error_m_s": 0.14672745991560276
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 4.89913120235636,
+          "speed_p95_error_m_s": 0.14353409051981666
+        }
+      }
+    },
+    {
+      "record": 62,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 63,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 64,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 65,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 66,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 67,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 68,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 69,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 6,
+        "moving_wrist": 6,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": 42.972684680264535,
+          "speed_p95_error_m_s": 0.3067802563954906
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": 30.25188460416727,
+          "speed_p95_error_m_s": 0.40136449311604466
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": 11.730664528889477,
+          "speed_p95_error_m_s": 0.16306387567164773
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": 10.194344522886992,
+          "speed_p95_error_m_s": 0.11056091955069576
+        }
+      }
+    },
+    {
+      "record": 70,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 71,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    },
+    {
+      "record": 72,
+      "counts": {
+        "candidate": 10,
+        "continuous": 10,
+        "valid_wrist": 0,
+        "moving_wrist": 0,
+        "binary_gripper": 0,
+        "single_crossing": 0
+      },
+      "arms": {
+        "spline-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k4-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "spline-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        },
+        "cosine-k8-stride1": {
+          "wrist_rmse_mm": null,
+          "speed_p95_error_m_s": null
+        }
+      }
+    }
+  ]
+}

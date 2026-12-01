@@ -1,0 +1,87 @@
+{
+  "kai-v3": {
+    "protocol": {
+      "start": 432,
+      "limit": 32,
+      "cap": 128,
+      "hop": 8
+    },
+    "matched_hop_frames": {
+      "1": {
+        "gap_deg": 0.08448070112166432,
+        "half_bracket_absolute_error_deg": 0.000501958828332709
+      },
+      "2": {
+        "gap_deg": 0.27092121911500694,
+        "half_bracket_absolute_error_deg": 0.0022307203814995093
+      },
+      "4": {
+        "gap_deg": 1.1917610647725283,
+        "half_bracket_absolute_error_deg": 0.021808134283973265
+      },
+      "8": {
+        "gap_deg": 2.5621421822706996,
+        "half_bracket_absolute_error_deg": 0.07126237398060545
+      }
+    },
+    "counts": {
+      "recordings_read": 32,
+      "candidate_triplets": 224,
+      "accepted_triplets": 130,
+      "masked_or_clock_rejected": 94
+    },
+    "recordings_with_support": 26,
+    "mean_recording_mean_deg": 2.5621421822707,
+    "median_recording_mean_deg": 1.8301362904499818,
+    "mean_recording_duration_s": 0.5333333333489926,
+    "largest_triplet": {
+      "ordinal": 439,
+      "frame": 17,
+      "seconds": 0.533333334,
+      "gap_deg": 20.501936014380693,
+      "bracket_norm": 0.7636313905970377
+    }
+  },
+  "interndata_franka_panda": {
+    "protocol": {
+      "start": 432,
+      "limit": 32,
+      "cap": 128,
+      "hop": 8
+    },
+    "matched_hop_frames": {
+      "1": {
+        "gap_deg": 7.673819612649919e-05,
+        "half_bracket_absolute_error_deg": 2.297732790039653e-09
+      },
+      "2": {
+        "gap_deg": 0.0005949188116452362,
+        "half_bracket_absolute_error_deg": 7.257709000140598e-08
+      },
+      "4": {
+        "gap_deg": 0.004466047256167042,
+        "half_bracket_absolute_error_deg": 2.2100495981351244e-06
+      },
+      "8": {
+        "gap_deg": 0.032179287281407655,
+        "half_bracket_absolute_error_deg": 6.41147657748946e-05
+      }
+    },
+    "counts": {
+      "recordings_read": 32,
+      "candidate_triplets": 224,
+      "accepted_triplets": 224
+    },
+    "recordings_with_support": 32,
+    "mean_recording_mean_deg": 0.03217928728140765,
+    "median_recording_mean_deg": 0.02016952049563209,
+    "mean_recording_duration_s": 0.5333333334285714,
+    "largest_triplet": {
+      "ordinal": 461,
+      "frame": 34,
+      "seconds": 0.5333333329999999,
+      "gap_deg": 0.35698949573914696,
+      "bracket_norm": 0.012491615179446768
+    }
+  }
+}

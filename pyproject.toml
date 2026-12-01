@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "action-exp"
+version = "0.1.0"
+description = "Physical-space diagnostics for spline trajectories in robot action flows"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+recorded = ["pyarrow>=14"]
+
+[tool.setuptools.packages.find]
+include = ["action_exp*"]
